@@ -1,0 +1,8 @@
+{
+  "tone_counts": [16, 64],
+  "cases_per_setting": 3,
+  "taps": 8,
+  "gamma": 1.2,
+  "energy_budget": 200.0,
+  "bmax": 15
+}
